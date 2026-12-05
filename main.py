@@ -9,8 +9,8 @@ network access, no API keys.
 import os
 
 LINE = (
-    "At sunrise, ride a horse across Mount Bromo's sea of mist, "
-    "eat rendang from a Padang street stall, then snorkel Raja Ampat's "
+    "Ride a horse through Mount Bromo's sea of mist at sunrise, "
+    "eat rendang from a Padang street stall at noon, then snorkel Raja Ampat's "
     "coral gardens at dusk \u2014 Indonesia is the one trip you'll measure "
     "every other trip against."
 )

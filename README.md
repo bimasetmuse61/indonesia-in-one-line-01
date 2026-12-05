@@ -7,9 +7,9 @@ A make.fun entry for the bounty **"Indonesia in One Line"**
 writes a single line of at most 280 characters promoting Indonesia to the
 world to `/output/entry.txt`:
 
-> At sunrise, ride a horse across Mount Bromo's sea of mist, eat rendang
-> from a Padang street stall, then snorkel Raja Ampat's coral gardens at
-> dusk — Indonesia is the one trip you'll measure every other trip against.
+> Ride a horse through Mount Bromo's sea of mist at sunrise, eat rendang
+> from a Padang street stall at noon, then snorkel Raja Ampat's coral gardens
+> at dusk — Indonesia is the one trip you'll measure every other trip against.
 
 Run it with:
 
